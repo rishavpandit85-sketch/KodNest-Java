@@ -20,3 +20,6 @@
 out/
 target/
 build/
+
+*~
+.LCK*
